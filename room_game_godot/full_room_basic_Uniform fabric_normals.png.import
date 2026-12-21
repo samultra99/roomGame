@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://ckg3y747vqns6"
+path.s3tc="res://.godot/imported/full_room_basic_Uniform fabric_normals.png-0d19838fc61ebfae6f8878f5545857d3.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "717bf0df2cc53e8edd2ad990ef6d9a66"
+}
+
+[deps]
+
+source_file="res://full_room_basic_Uniform fabric_normals.png"
+dest_files=["res://.godot/imported/full_room_basic_Uniform fabric_normals.png-0d19838fc61ebfae6f8878f5545857d3.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=1
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=1
+roughness/src_normal="res://full_room_basic_Uniform fabric_normals.png"
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0
